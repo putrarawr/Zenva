@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+    background-color: #08080a;
+    color: #f4f4f6;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e2c799;
+    outline-offset: 3px;
+  }
+}
